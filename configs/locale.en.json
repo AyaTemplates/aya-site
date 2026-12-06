@@ -1,0 +1,265 @@
+{
+  "phone": "",
+  "address": "",
+  "siteName": "AYA Templates",
+  "siteTagline": "Free & Premium WordPress Themes - All WordPress Themes are designed and developed by a human - HUMAN-DESIGNED. HUMAN-BUILT. HUMAN-MADE.",
+  "siteUrl": "https://ayatemplates.com",
+  "logoPath": "/logo.png",
+  "promoBanner": {
+    "lines": [
+      "No Additional Fees. Pay Once and Use Unlimited Time for Unlimited Domains. Free Lifetime Updates."
+    ]
+  },
+  "labels": {
+    "phone": "Phone",
+    "address": "Address",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contacts",
+    "followUs": "Follow Us",
+    "searchPlaceholder": "Search themes...",
+    "allCategories": "All Categories",
+    "sortByName": "Sort by Name",
+    "sortByPrice": "Sort by Price",
+    "sortByNewest": "Sort by Newest",
+    "loadingProducts": "Loading themes...",
+    "noProductsFound": "No themes found...",
+    "productDetails": "Theme Details",
+    "products": "Shop",
+    "recentProducts": "WordPress Themes",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "livePreview": "Live Preview",
+    "viewProduct": "View Theme",
+    "cartEmpty": "Your cart is empty.",
+    "viewCart": "View Cart",
+    "total": "Total",
+    "quantity": "Quantity",
+    "proceedToCheckout": "Proceed to Checkout",
+    "remove": "Remove",
+    "unitPrice": "Unit Price",
+    "productTotal": "Product Total",
+    "cartTitle": "Your Shopping Cart",
+    "yourCart": "Cart",
+    "price": "Price",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "noShippingSelected": "Not selected",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "country": "Country",
+    "state": "State",
+    "city": "City",
+    "address1": "Address Line 1",
+    "address2": "Address Line 2",
+    "postalCode": "Postal Code",
+    "shippingInformation": "Shipping Information",
+    "billingInformation": "Billing Information",
+    "shippingMethod": "Shipping Method",
+    "paymentMethod": "Payment Method",
+    "placeOrder": "Place Order",
+    "placingOrder": "Placing Order...",
+    "checkoutValidationError": "Please complete all required fields.",
+    "orderPlacedSuccess": "Your order has been placed successfully!",
+    "orderFailed": "Failed to place order. Please try again.",
+    "sameAsShipping": "Same as Shipping",
+    "orderConfirmationTitle": "Your AYA Templates Order Confirmation",
+    "orderConfirmationMessage": "Your order was placed successfully. Thank you for your purchase!",
+    "orderDetails": "Order Details",
+    "orderId": "Order ID",
+    "orderDate": "Order Date",
+    "completeBeforePayment": "Please complete all billing fields before selecting a payment method.",
+    "payNow": "Pay Now"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/",
+      "children": [
+        {
+          "label": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "label": "Various Articles",
+          "href": "/various-articles/"
+        },
+        {
+          "label": "Free E-books",
+          "href": "/free-e-books/"
+        },
+        {
+          "label": "Color Schemes",
+          "href": "/color-schemes/"
+        }
+      ]
+    },
+    {
+      "label": "Themes",
+      "href": "/products/"
+    },
+    {
+      "label": "Documentation",
+      "href": "/documentation/",
+      "children": [
+        {
+          "label": "WordPress Theme Installation",
+          "href": "/documentation/wordpress-theme-installation/"
+        },
+        {
+          "label": "One Click Demo Import",
+          "href": "/documentation/one-click-demo-import/"
+        },
+        {
+          "label": "WordPress Header Logo",
+          "href": "/documentation/wordpress-header-logo/"
+        },
+        {
+          "label": "Clients, Testimonials, Projects",
+          "href": "/documentation/clients-testimonials-projects/"
+        },
+        {
+          "label": "Contact Form Template",
+          "href": "/documentation/contact-form-template/"
+        },
+        {
+          "label": "Customize WordPress Homepage",
+          "href": "/documentation/customize-wordpress-homepage/"
+        },
+        {
+          "label": "Customize Theme Colors",
+          "href": "/documentation/customize-theme-colors/"
+        },
+        {
+          "label": "Animation Effect Customization",
+          "href": "/documentation/animation-effect-customization/"
+        },
+        {
+          "label": "Menus",
+          "href": "/documentation/menus/"
+        },
+        {
+          "label": "Theme Options Overview",
+          "href": "/documentation/theme-options-overview/"
+        },
+        {
+          "label": "Translate a Theme",
+          "href": "/documentation/translate-a-theme/"
+        },
+        {
+          "label": "Update to Latest Theme Version",
+          "href": "/documentation/update-to-latest-theme-version/"
+        },
+        {
+          "label": "FAQ",
+          "href": "/wordpress-themes-logo-brand-identity-designs-faq/"
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contact/"
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": "WordPress Themes",
+      "href": "/products/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contact/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "pinterest",
+      "icon": "SiPinterest",
+      "url": "https://www.pinterest.com/ayatemplates"
+    },
+    {
+      "id": "behance",
+      "icon": "SiBehance",
+      "url": "https://www.behance.net/ayatemplates"
+    },
+    {
+      "id": "facebook",
+      "icon": "SiFacebook",
+      "url": "https://www.facebook.com/ayatemplates/"
+    },
+    {
+      "id": "instagram",
+      "icon": "SiInstagram",
+      "url": "https://www.instagram.com/aya.templates/"
+    }
+  ],
+  "homepage": {
+    "banner": {
+      "title": "AYA Templates",
+      "subtitle": "Your Zen WordPress Themes",
+      "buttonText": "Browse Themes",
+      "imagePath": "/homepage-banner.jpg",
+      "ctaLink": "/products"
+    },
+    "brandStory": {
+      "title": "About AYA Templates",
+      "description": "Beautifully designed WordPress templates, aiming simplicity, balance, and harmony.",
+      "buttonText": "Read More",
+      "ctaLink": "/about"
+    },
+    "testimonialsTitle": "What Our Customers Say",
+    "testimonials": [],
+    "newsletter": {
+      "title": "Newsletter Subscription",
+      "description": "Subscribe to receive news about new WordPress themes, updates and special offers.",
+      "placeholder": "Enter your email",
+      "buttonText": "Subscribe"
+    },
+    "brandsTitle": "",
+    "brands": []
+  },
+  "about": {
+    "title": "About",
+    "content": "I’m the founder of AyaTemplates.com, a small but meaningful creative studio devoted to bringing clarity, beauty, and purpose into the digital space through logo design, brand identity, and WordPress themes.\n\n✧ Who I Am\n\nMy name is Aneliya, or just Aya. I’m a lifelong seeker of meaning, balance, and beauty. My creative process is rooted in spirituality, nature, sacred geometry, and intuitive design. Every line, every color, every symbol in my work is chosen with purpose and heart.\n\nI believe that true design goes beyond surface. It communicates. It transforms. It inspires.\n\n✧ My Design Philosophy\n\nDesign for me is sacred work. I learn from the symmetry and harmony of nature. Sacred Geometry is present in many of my logos and templates – it’s a universal language of order, peace, and energy. I often work in the open air: in nature, parks, or mountains. That’s where creativity flows best, where soul and structure unite.\n\n✧ What I Offer\n\n✓ Unique Logo & Brand Identity Design\n\n✓ Business Cards, Digital Branding, and Custom Visuals\n\n✓ Fresh, Elegant WordPress Themes (free and premium)\n\n✓ Designs created with Sacred Geometry & Natural Colors\n\n✓ Spiritual, soulful, modern aesthetics\n\nMy goal is to support conscious creators, coaches, healers, artists, and entrepreneurs to build a brand that feels aligned, empowered, and beautiful.\n\n✧ WordPress Themes\n\nAt AyaTemplates, we create both free and premium WordPress themes – clean, elegant, and intuitive.\n\nYou can find our free themes on WordPress.org.Premium themes are available directly from our site for only $24.99 per theme — no hidden fees, no upsells.\n\nPremium features include:\n\n✓ 100+ Customizer Options✓ WooCommerce and bbPress Integration✓ Custom Post Types & Page Templates✓ Extra Widgets and Layout Flexibility✓ SEO-friendly structure✓ and more…\n\n✧ My Mission\n\nI design for people who believe they can change the world for the better. I want to support those at the beginning of something new, those who seek meaning, and those who are not afraid to be authentic.\n\nMy work is infused with care, intention, and energy. It is created to help you not only communicate beautifully with your clients – but also to feel more aligned with your own inner clarity and calling.\n\nWhen something is made with love, it works differently. It speaks to the soul.That’s what I believe. That’s what I strive for.\n\n✧ Beyond Design: Books, Courses & Inspiration\n\nMy creative journey continues beyond design.\n\n🌿 Books I’m writing:I am the author of several books (in progress and published), exploring the intersection of spirituality, psychology, healing, and creativity, including:\n\n✓ The Dark Night of the Soul: Depression and Spiritual Growth\n\n✓ The Cancer Miasm in Homeopathy\n\n✓ Moon Medicine: Cycles, Emotions, and the Sacred Feminine\n\n✓ Solar Soul: The Plasma Path to Higher Consciousness\n\n✓ Where the Rosehip Blooms: Finding Healing in Wild Places\n\n✓ Creative Synergy: AI Tools in the Hands of Artists\n\n✓ The Spirit of Commerce: Conscious Business and Ethical Entrepreneurship\n\n📚 Many of these books are a bridge between the soul and the mind, the natural and the digital, the mystical and the practical.\n\n🧠 Online Courses:I’m also developing courses in:\n\n✓ SEO and Digital Marketing\n\n✓ WordPress and E-Commerce\n\n✓ Creative CSS Design\n\n✓ Python for GUI & Creative Design\n\n✓ AI in Art and Music\n\n✧ Values & Vision\n\n✓ Modernity✓ Purity✓ Intention✓ Effectiveness✓ Professionalism✓ Alignment✓ Soulfulness\n\nI work with a small but real community of conscious clients. I don’t seek mass reach – I seek true connection. My clients are visionary, heart-led, and walking their own True path – just like me.\n\nI don’t compete. I create.And I’m deeply grateful for everyone who resonates with this journey.\n\n✧ Let’s Connect\n\nIf you feel a spark of recognition or inspiration here – reach out.Whether you need a custom design, a soulful logo, a creative collaboration, or simply want to say hello, you are always welcome.\n\n📚 Discover My Books on AmazonExplore my spiritual, healing, and creative works:➡️ See My Author Page on Amazon » (replace with your actual Amazon link)\n\n🎥 Watch My Creative Journey on YouTubeMusic, inspiration, and soul:\n\n🎥 YouTube Channel:\n\nAnelly Aya – where I share music, spiritual reflections, and inspiration\n\nAnelly Aya – where I share music, spiritual reflections, and inspiration\n\n➡️ Instagram: @AnellyAya.Art➡️ Pinterest: Aya Templates\n\nWith gratitude, creativity, and light,Aya✿ Founder of AyaTemplates.com\n\nSupport our work:"
+  },
+  "contactForm": {
+    "title": "Contacts",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Your Message",
+    "buttonText": "Send Message",
+    "successMessage": "Your message has been sent successfully!",
+    "errorMessage": "Failed to send message. Please try again later.",
+    "captchaError": "reCAPTCHA is not yet available."
+  },
+  "copyright": "Copyright © 2016 - 2026 ayatemplates.com. Made with Love. All Rights Reserved.",
+  "email": "info@ayatemplates.com",
+  "seo": {
+    "homeTitle": "AYA Templates – Free & Premium WordPress Themes – HUMAN-DESIGNED. HUMAN-BUILT. HUMAN-MADE",
+    "homeDescription": "AYA Templates – premium WordPress themes designed and developed by a human: fully responsive, customizable, with One Click Demo Import, WooCommerce support and free lifetime updates.",
+    "blogDescription": "Articles about WordPress themes, logo and brand identity design, sacred geometry, spirituality and creativity."
+  }
+}
