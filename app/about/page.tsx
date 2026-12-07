@@ -2,11 +2,17 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocalization } from "../utils/getLocalization";
 
+// The About text can be plain text or HTML (HTML keeps the links of the original page)
+const isHtml = (s: string) => s.trim().startsWith("<");
+const plain = (s: string) => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+
 export const metadata = ((): Metadata => {
   const { about, siteName } = getLocalization();
   return {
     title: `${about.title} – ${siteName}`,
-    description: about.content.split("\n")[0],
+    description: isHtml(about.content)
+      ? plain(about.content).slice(0, 160).replace(/\s\S*$/, "") + "…"
+      : about.content.split("\n")[0],
     alternates: { canonical: "/about/" },
   };
 })();
@@ -20,7 +26,11 @@ export default function AboutPage() {
       <div className="max-w-[1180px] mx-auto px-4 md:px-6">
         <h1 className="text-[34px] text-[var(--zen-heading)] mb-6">{about.title}</h1>
         <div className={`grid grid-cols-1 gap-10 items-start ${about.imagePath ? "md:grid-cols-[2fr_1fr]" : ""}`}>
-          <div className="zen-content text-[17px] whitespace-pre-line">{about.content}</div>
+          {isHtml(about.content) ? (
+            <div className="zen-content text-[17px]" dangerouslySetInnerHTML={{ __html: about.content }} />
+          ) : (
+            <div className="zen-content text-[17px] whitespace-pre-line">{about.content}</div>
+          )}
           {about.imagePath && (
             <Image
               src={about.imagePath}
