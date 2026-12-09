@@ -64,7 +64,7 @@ export default function NewsletterSignup() {
           </form>
 
           {/* GDPR CHECKBOX - ТОВА ЛИПСВАШЕ */}
-          <div className="mt-4 max-w- mx-auto text-left">
+          <div className="text-center mt-4 max-w- mx-auto text-left">
             <label className="flex items-start gap-2 text- text-[#555] cursor-pointer">
               <input
                 type="checkbox"
@@ -74,7 +74,7 @@ export default function NewsletterSignup() {
                 className="mt-"
               />
               <span>
-                Съгласен съм имейлът ми да се пази за изпращане на бюлетин и съм прочел{" "}
+                I agree that my email address may be retained for the purpose of sending the newsletter, and I have read{" "}
                 <a href="/privacy-policy/" target="_blank" className="underline text-[var(--zen-green-dark)]">
                   Privacy Policy
                 </a>{" "}
