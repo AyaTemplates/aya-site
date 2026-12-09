@@ -45,7 +45,7 @@ export default function NewsletterSignup() {
   return (
     <section className="py-12">
       <div className="max-w- mx-auto px-4">
-        <div className="bg-[var(--zen-lavender)] text-center px-6 py-10">
+        <div className="bg-[var(--zen-lavender)] text-center px-6 py-10 text-center">
           <h2 className="text- text-[var(--zen-heading)]">{newsletter.title}</h2>
           <p className="text-[#555] mt-2 text-center">{newsletter.description}</p>
 
