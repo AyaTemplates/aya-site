@@ -73,7 +73,7 @@ export default function NewsletterSignup() {
                 required
                 className="mt-"
               />
-              <span>
+              <span text-center >
                 I agree that my email address may be retained for the purpose of sending the newsletter, and I have read{" "}
                 <a href="/privacy-policy/" target="_blank" className="underline text-[var(--zen-green-dark)]">
                   Privacy Policy
