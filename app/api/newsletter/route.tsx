@@ -18,7 +18,7 @@ export async function POST(req: Request) {
     const MAILCHIMP_SERVER_PREFIX = process.env.MAILCHIMP_SERVER_PREFIX;
 
     if (!MAILCHIMP_API_KEY || !MAILCHIMP_AUDIENCE_ID || !MAILCHIMP_SERVER_PREFIX) {
-      console.error("Missing 【entity-Mailchimp¦canonical_name=Mailchimp】 env vars");
+      console.error("Missing Mailchimp env vars");
       return NextResponse.json({ error: "Server configuration error" }, { status: 500 });
     }
 
