@@ -44,12 +44,12 @@ export default function NewsletterSignup() {
 
   return (
     <section className="py-12">
-      <div className="max-w- mx-auto px-4">
-        <div className="bg-[var(--zen-lavender)] text-center px-6 py-10 text-center">
-          <h2 className="text- text-[var(--zen-heading)]">{newsletter.title}</h2>
-          <p className="text-[#555] mt-2 text-center">{newsletter.description}</p>
+      <div className="max-w-[1180px] mx-auto px-4">
+        <div className="bg-[var(--zen-lavender)] text-center px-6 py-10">
+          <h2 className="text-[28px] text-[var(--zen-heading)]">{newsletter.title}</h2>
+          <p className="text-[#555] mt-2">{newsletter.description}</p>
 
-          <form onSubmit={handleSubmit} className="mt-6 flex flex-col sm:flex-row justify-center gap-2 max-w- mx-auto">
+          <form onSubmit={handleSubmit} className="mt-6 flex flex-col sm:flex-row justify-center gap-2">
             <input
               type="email"
               value={email}
@@ -63,17 +63,17 @@ export default function NewsletterSignup() {
             </button>
           </form>
 
-          {/* GDPR CHECKBOX - ТОВА ЛИПСВАШЕ */}
-          <div className="text-center mt-4 max-w- mx-auto text-left">
-            <label className="flex items-start gap-2 text- text-[#555] cursor-pointer">
+          {/* GDPR consent: centred under the form */}
+          <div className="mt-4 max-w-[600px] mx-auto">
+            <label className="block text-center text-[14px] leading-relaxed text-[#555] cursor-pointer">
               <input
                 type="checkbox"
                 checked={consent}
                 onChange={(e) => setConsent(e.target.checked)}
                 required
-                className="mt-"
+                className="mr-2 align-middle"
               />
-              <span text-center >
+              <span className="align-middle">
                 I agree that my email address may be retained for the purpose of sending the newsletter, and I have read{" "}
                 <a href="/privacy-policy/" target="_blank" className="underline text-[var(--zen-green-dark)]">
                   Privacy Policy
