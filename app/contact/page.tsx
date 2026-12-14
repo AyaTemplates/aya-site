@@ -1,6 +1,7 @@
 'use client';
 import { GoogleReCaptchaProvider } from 'react-google-recaptcha-v3';
 import ContactUsForm from "../components/ContactUsForm";
+import ContactLinks from "../components/ContactLinks";
 
 // Get reCAPTCHA site key at module level (replaced at build time by Next.js)
 const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
@@ -25,6 +26,9 @@ export default function ContactPage() {
         <GoogleReCaptchaProvider reCaptchaKey={RECAPTCHA_SITE_KEY}>
             <ContactUsForm />
         </GoogleReCaptchaProvider>
+        <div className="max-w-[900px] mx-auto px-4 md:px-6 pb-10">
+          <ContactLinks />
+        </div>
       </main>
     );
   }

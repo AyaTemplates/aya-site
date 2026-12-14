@@ -1,0 +1,33 @@
+{
+  "_note": "Contact links shown on the About page and under the form on the Contact page. Each group is a separate block; leave email empty to hide it.",
+  "title": "Contacts & Links",
+  "groups": [
+    [
+      { "label": "Social Profile Links", "url": "https://direct.me/anellyaya" },
+      { "label": "LinkTree", "url": "https://linktr.ee/nel.anel.bg" },
+      { "label": "Email", "url": "mailto:anelly.ayya@gmail.com", "text": "anelly.ayya@gmail.com" }
+    ],
+    [
+      { "label": "Anelly Aya Writer", "url": "https://sites.google.com/view/anellyayawriter" },
+      { "label": "Anelly Aya HandMade Art", "url": "https://sites.google.com/view/anellyayahandmadeart" },
+      { "label": "Websites by Anelly Aya", "url": "https://sites.google.com/view/websites-by-anelly-aya" },
+      { "label": "Anelly Aya Music", "url": "https://sites.google.com/view/anellyyamusic" },
+      { "label": "Anelly Aya Art", "url": "https://sites.google.com/view/anelly-aya-art" },
+      { "label": "Anely Aya Photography", "url": "https://sites.google.com/view/anelly-aya-photography" }
+    ],
+    [
+      { "label": "Anelly Aya Blog", "url": "https://anellyaya.blogspot.com/" },
+      { "label": "Inspirations with Anelly Aya Blog", "url": "https://anellyayya.blogspot.com/" }
+    ],
+    [
+      { "label": "Instagram Profile", "url": "https://www.instagram.com/anelly.aya/" },
+      { "label": "Facebook Profile", "url": "https://www.facebook.com/aneliya.aya/" },
+      { "label": "YouTube Channel", "url": "https://www.youtube.com/@AnellyAya-official" },
+      { "label": "Patreon Page", "url": "https://patreon.com/user?u=112141416" }
+    ],
+    [
+      { "label": "Amazon Books", "url": "https://amzn.to/3TaeDks" },
+      { "label": "Buy E-book via PayPal", "url": "https://www.paypal.com/ncp/payment/3MCU4LYLSXTYG" }
+    ]
+  ]
+}

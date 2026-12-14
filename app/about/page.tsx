@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocalization } from "../utils/getLocalization";
+import ContactLinks from "../components/ContactLinks";
 
 // The About text can be plain text or HTML (HTML keeps the links of the original page)
 const isHtml = (s: string) => s.trim().startsWith("<");
@@ -26,11 +27,14 @@ export default function AboutPage() {
       <div className="max-w-[1180px] mx-auto px-4 md:px-6">
         <h1 className="text-[34px] text-[var(--zen-heading)] mb-6">{about.title}</h1>
         <div className={`grid grid-cols-1 gap-10 items-start ${about.imagePath ? "md:grid-cols-[2fr_1fr]" : ""}`}>
-          {isHtml(about.content) ? (
-            <div className="zen-content text-[17px]" dangerouslySetInnerHTML={{ __html: about.content }} />
-          ) : (
-            <div className="zen-content text-[17px] whitespace-pre-line">{about.content}</div>
-          )}
+          <div>
+            {isHtml(about.content) ? (
+              <div className="zen-content text-[17px]" dangerouslySetInnerHTML={{ __html: about.content }} />
+            ) : (
+              <div className="zen-content text-[17px] whitespace-pre-line">{about.content}</div>
+            )}
+            <ContactLinks className="mt-8" />
+          </div>
           {about.imagePath && (
             <Image
               src={about.imagePath}
